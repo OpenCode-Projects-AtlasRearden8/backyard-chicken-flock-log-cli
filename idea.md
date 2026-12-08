@@ -1,0 +1,6 @@
+Problem: A backyard keeper with six hens writes "4 eggs, 2 scoops layer pellets" in a paper notebook, so by fall she cannot tell whether the flock's feed cost per egg has quietly climbed or whether the drop to 2 eggs/day is molt, an aging hen, or a predator pressure change.
+Who: Hobby poultry keepers with 3-20 hens who keep paper notebooks and want local, no-subscription record keeping.
+Today: They scribble dated lines in a spiral notebook, then page back by hand to judge production; feed receipts are separate, so cost per egg is never calculated and a slow decline is noticed only weeks late.
+Alternatives: Commercial mobile apps like FlockManager and Coop Tracker store records in the cloud behind accounts/subscriptions and don't compute feed cost per egg from bulk feed purchases; a generic spreadsheet can compute totals but gives no molt/hen-age model, no declining-production flag, and no offline plain-text workflow.
+Why this wins: A single local Python CLI keeps one JSON log, computes feed cost per egg from recorded feed purchases, flags statistically meaningful production declines with hen ages and molt context, exports CSV/Markdown, and optionally asks a local Ollama model for a plain-English trend summary - no account, no keys, no cloud.
+VERDICT: BUILD
